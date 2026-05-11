@@ -1,0 +1,43 @@
+---
+description: Contexte global du projet Momentum — jeu RPG mobile basé sur les habitudes réelles
+alwaysApply: true
+---
+
+# Projet MOMENTUM
+
+## Concept
+RPG narratif mobile où le personnage du joueur évolue uniquement grâce à ses vraies habitudes quotidiennes.
+Basé sur le Behavior Model de BJ Fogg (B = MAP : Motivation × Ability × Prompt).
+
+## Principes fondateurs (BJ Fogg)
+- **Tiny Habits** : chaque habitude = micro-action validée, jamais punition
+- **Célébration immédiate** : feedback positif dans les 2 secondes après validation
+- **Réduire la friction** : onboarding < 60 secondes, validation en 1 tap
+- **Prompt contextuel** : notifications basées sur la routine existante du joueur
+
+## Stack technique
+- **Moteur** : Unity 2D LTS
+- **Backend** : Supabase (auth, DB, realtime)
+- **Notifications** : Firebase Cloud Messaging
+- **AI Narratif** : GPT-4o pour dialogues génératifs
+- **Art** : Pixel art (Aseprite), résolution 320×568
+
+## Modèle économique cible
+- Free-to-play + cosmétiques (non pay-to-win)
+- Premium narrative DLC
+- Abonnement "Coach Mode" (suivi habits avancé)
+
+## KPIs prioritaires
+- Day-1 retention > 40%
+- Day-7 retention > 20%
+- Habit streak moyen > 5 jours
+- ARPU cible : 2,50 €/mois
+
+## Contraintes
+- RGPD : données habits chiffrées localement, sync opt-in
+- Accessibilité : daltonisme, lisibilité police min 14px
+- Offline-first : le jeu fonctionne sans connexion
+
+## Organisation
+PME de 5 à 12 personnes, fonctionnement agile en sprints de 2 semaines.
+Chaque décision importante est documentée dans `docs/` (GDD, ADR, briefs).

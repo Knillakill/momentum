@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "com.unity.2d.animation": "9.1.3",
+    "com.unity.2d.sprite": "1.0.0",
+    "com.unity.2d.tilemap": "1.0.0",
+    "com.unity.addressables": "1.21.21",
+    "com.unity.mobile.notifications": "2.3.2",
+    "com.unity.nuget.newtonsoft-json": "3.2.1",
+    "com.unity.test-framework": "1.3.9",
+    "com.unity.textmeshpro": "3.0.9",
+    "com.unity.ugui": "1.0.0"
+  },
+  "scopedRegistries": [
+    {
+      "name": "OpenUPM",
+      "url": "https://package.openupm.com",
+      "scopes": [
+        "com.github.unity3d-open-source-sqlite",
+        "io.supabase"
+      ]
+    }
+  ]
+}

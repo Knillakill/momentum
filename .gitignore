@@ -1,0 +1,30 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.pidb
+*.unityproj
+*.suo
+*.userprefs
+*.booproj
+sysinfo.txt
+MemoryCaptures/
+.vsconfig
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.idea/
+.vscode/settings.json
+*.swp
+
+# Secrets
+*.env
+secrets.yaml
